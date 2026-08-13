@@ -264,6 +264,9 @@ support-ticket-triage-agent/
 ## 👤 Author
 
 <p align="center">
-<b>Mopuru Upendra Reddy</b><br/>
+<b>Mopuru Upendra Reddy</b><br/><br/>
 <a href="https://github.com/upendra8690"><img src="https://img.shields.io/badge/GitHub-upendra8690-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/mopuru-upendra-reddy-374048303"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://sites.google.com/view/mopuru-upendra-reddy"><img src="https://img.shields.io/badge/Portfolio-Website-1e1e2e?style=for-the-badge&logoColor=white" alt="Portfolio"/></a>
+<a href="mailto:upendra8680@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
