@@ -1,0 +1,112 @@
+[
+  {
+    "id": "ticket-001",
+    "subject": "Charged twice for my subscription this month",
+    "category": "Billing",
+    "urgency": "High",
+    "confidence": 0.95,
+    "reasoning": "The customer is reporting a duplicate charge for their subscription, which is a clear billing issue that requires urgent attention to correct their account balance.",
+    "routing_team": "Billing & Finance",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-002",
+    "subject": "App completely down, cannot log in at all",
+    "category": "Technical",
+    "urgency": "Critical",
+    "confidence": 0.99,
+    "reasoning": "The customer reports a 500 error when trying to log in, indicating a technical issue, and states that their production is down with significant business impact.",
+    "routing_team": "Engineering / Product Support (ESCALATED)",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-003",
+    "subject": "Password reset email never arrives",
+    "category": "Account",
+    "urgency": "Medium",
+    "confidence": 0.9,
+    "reasoning": "I chose the Account category because the customer is having trouble with password reset emails, and Medium urgency because the issue is impacting their ability to access their account on one device, but they have a workaround on another device.",
+    "routing_team": "Customer Success",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-004",
+    "subject": "Would love a dark mode option",
+    "category": "Feature Request",
+    "urgency": "Low",
+    "confidence": 0.9,
+    "reasoning": "The customer is suggesting a new feature that doesn't exist yet, specifically a dark mode option, and explicitly states it's not urgent.",
+    "routing_team": "Product Team",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-005",
+    "subject": "Does this work on mobile?",
+    "category": "General",
+    "urgency": "Low",
+    "confidence": 0.8,
+    "reasoning": "The customer is asking a general question about mobile compatibility with no indication of a critical issue or time-sensitive problem.",
+    "routing_team": "Tier 1 Support",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-006",
+    "subject": "CSV export button throws an error",
+    "category": "Technical",
+    "urgency": "Medium",
+    "confidence": 0.9,
+    "reasoning": "The customer reports a specific error when using the CSV export button, indicating a technical issue, but a workaround exists through the API.",
+    "routing_team": "Engineering / Product Support",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-007",
+    "subject": "Question about a line item on my last invoice",
+    "category": "Billing",
+    "urgency": "Low",
+    "confidence": 0.9,
+    "reasoning": "The customer is inquiring about a specific line item on their invoice, indicating a billing-related question with no urgent issue stated.",
+    "routing_team": "Billing & Finance",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-008",
+    "subject": "Locked out after too many 2FA attempts, whole team blocked",
+    "category": "Account",
+    "urgency": "Critical",
+    "confidence": 0.95,
+    "reasoning": "The customer is locked out of their account due to excessive 2FA attempts and their entire team is blocked, causing significant business impact.",
+    "routing_team": "Customer Success (ESCALATED)",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-009",
+    "subject": "Any plans for webhook support?",
+    "category": "Feature Request",
+    "urgency": "Low",
+    "confidence": 0.9,
+    "reasoning": "The customer is asking for new functionality, specifically webhook support, to improve their workflow and reduce API load, which clearly falls under feature request with no urgent need stated.",
+    "routing_team": "Product Team",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-010",
+    "subject": "This is ridiculous",
+    "category": "General",
+    "urgency": "Medium",
+    "confidence": 0.6,
+    "reasoning": "The customer is expressing frustration but the issue is unclear, suggesting a general inquiry with moderate urgency due to the customer's emotional state.",
+    "routing_team": "Tier 1 Support",
+    "needs_human_review": false
+  },
+  {
+    "id": "ticket-011",
+    "subject": "Upgraded for the automation feature but now not sure what to do",
+    "category": "Technical",
+    "urgency": "Medium",
+    "confidence": 0.8,
+    "reasoning": "The customer paid for a new feature, is experiencing errors, and is unsure how to proceed, indicating a technical issue that needs resolution.",
+    "routing_team": "Engineering / Product Support",
+    "needs_human_review": false
+  }
+]

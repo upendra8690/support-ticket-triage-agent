@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ticket-001",
+    "subject": "Charged twice for my subscription this month",
+    "body": "I just noticed two identical charges of $49 on my card on the same day, August 10th. I only have one account and one subscription. Can someone refund the duplicate charge urgently? This is affecting my business account balance."
+  },
+  {
+    "id": "ticket-002",
+    "subject": "App completely down, cannot log in at all",
+    "body": "Since this morning the entire app throws a 500 error the moment I try to log in. My whole team is blocked, we have a client demo in an hour and cannot access anything. Please help ASAP, this is production down for us."
+  },
+  {
+    "id": "ticket-003",
+    "subject": "Password reset email never arrives",
+    "body": "I requested a password reset three times over the last hour and the email never shows up, not even in spam. I can still use the app on my other logged-in device so it's not blocking me completely, but I'd like this fixed."
+  },
+  {
+    "id": "ticket-004",
+    "subject": "Would love a dark mode option",
+    "body": "Not urgent at all, just a suggestion -- it would be great if the dashboard had a dark mode toggle for late-night work. Loving the product otherwise!"
+  },
+  {
+    "id": "ticket-005",
+    "subject": "Does this work on mobile?",
+    "body": "Hi, quick question -- is there a mobile app, or does the web version work fine on a phone browser? Just checking before I recommend it to my team."
+  },
+  {
+    "id": "ticket-006",
+    "subject": "CSV export button throws an error",
+    "body": "Clicking 'Export to CSV' on the reports page gives me 'Something went wrong' every time. I can still pull the same data through the API as a workaround, so it's not blocking my week, but the button is clearly broken."
+  },
+  {
+    "id": "ticket-007",
+    "subject": "Question about a line item on my last invoice",
+    "body": "There's a $12 line item labeled 'add-on seat' on my July invoice that I don't recognize. Could someone explain what this is for? No rush, just want to understand my bill."
+  },
+  {
+    "id": "ticket-008",
+    "subject": "Locked out after too many 2FA attempts, whole team blocked",
+    "body": "Our admin account got locked after failed two-factor attempts and now nobody on the team can get in, including me. We use this daily for client work and are stuck until this is resolved."
+  },
+  {
+    "id": "ticket-009",
+    "subject": "Any plans for webhook support?",
+    "body": "We'd like to trigger internal workflows whenever a record changes in your system. Right now we're polling your API every 5 minutes which is wasteful for both of us. Native webhook support would let us react instantly and would probably reduce load on your API too."
+  },
+  {
+    "id": "ticket-010",
+    "subject": "This is ridiculous",
+    "body": "I don't even know where to start honestly. Things just feel off lately and I'm getting frustrated. Can someone look into my account?"
+  },
+  {
+    "id": "ticket-011",
+    "subject": "Upgraded for the automation feature but now not sure what to do",
+    "body": "I paid extra last week to unlock the new automation feature. Now it throws errors every time I try to use it, so I don't know if I should ask for a refund, wait for a fix, or if I'm just missing some setup step. Honestly not even sure what to ask for here."
+  }
+]
